@@ -4,7 +4,7 @@ Create a fully automatic crypto coins price listing website using this **Coin Ma
 
 This crypto plugin uses coinexchangeprice.com crypto data API to show live crypto prices, market cap, charts and other data related to a crypto coin.
 
-**Live Demo:** https://cryptocurrencyplugins.com/coin-marketcap/coins-table/
+**Demo:** [View Live Demo](https://cryptocurrencyplugins.com/coin-marketcap/coins-table/)
 
 ## Create Crypto Coins List Similar Like CoinMarketCap.com
 
@@ -38,8 +38,8 @@ You can also choose which data to display on individual coin pages:
 
 ## Also Check: Cryptocurrency Exchanges List Pro
 
-Show a list of **200+ crypto exchanges** along with their 24-hour trading volume.
+Show a list of **2500+ crypto exchanges** along with their 24-hour trading volume.
 
-- Display 200+ cryptocurrency exchanges.
+- Display 2500+ cryptocurrency exchanges.
 - Show 24-hour trading volume.
 - Automatically generate 200+ SEO-ready exchange pages.
