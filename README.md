@@ -1,30 +1,5 @@
 # Coin Market Cap & Prices – WordPress Cryptocurrency Plugin
 
-Independent project overview for the WordPress cryptocurrency plugin associated with CodeCanyon item **21429844**.
-
-## GitHub Pages
-
-This repository is prepared to publish the site from the root of the `main` branch.
-
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch `main` and folder `/(root)`.
-4. Save and wait for the Pages deployment to finish.
-
-Expected URL:
-
-https://pluginwordpresso.github.io/coin-market-cap-wordpress/
-
-The URL becomes active only after GitHub Pages is enabled and deployment succeeds.
-
-## Repository contents
-
-- `index.html` — responsive product landing page, SEO metadata and SoftwareApplication structured data.
-- `assets/site.css` — responsive styling.
-- `assets/favicon.svg` — project favicon.
-- `docs/FACT-CHECK.md` — product-brief and source-archive fact check.
-- `docs/DISTRIBUTION-NOTICE.md` — source and asset distribution cautions.
-
 ## Product overview
 
 Coin Market Cap & Prices is described as a WordPress plugin for publishing cryptocurrency listings with sortable rankings, prices, market capitalization, trading volume, percentage changes, charts and automatically generated coin detail pages.
